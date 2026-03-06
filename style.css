@@ -1,0 +1,11 @@
+body{
+    background-image:url(image/télécharger\ \(1\).webp ) ;
+    width:auto;
+    background-size: cover;
+}
+h1{
+    color: rgba(255, 255, 0, 0.582);
+}
+p{
+    color: rgba(255, 255, 0, 0.582);
+}
